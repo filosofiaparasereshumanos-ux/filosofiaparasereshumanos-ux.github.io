@@ -202,12 +202,36 @@ footer .brand img { width: 32px; }
   .game .box::before { background: linear-gradient(0deg, rgba(13,9,5,.95) 0%, rgba(13,9,5,.75) 55%, rgba(13,9,5,.15) 100%); }
   .btn { padding: 15px 22px; }
 }
+
+/* navidad: cinta, distintivo y barra fija */
+.xbar { position: sticky; top: 0; z-index: 50; display: none; align-items: center; justify-content: center; gap: 10px; padding: 10px 44px 10px 14px; background: linear-gradient(90deg, #8f1820, #d8433d 50%, #8f1820); background-size: 200% 100%; animation: xb 8s linear infinite; color: #fff; font: 600 .95rem var(--serif); text-align: center; box-shadow: 0 6px 24px rgba(0,0,0,.45); }
+body.navi .xbar { display: flex; }
+.xbar a { color: #fff3d6; font-weight: 700; white-space: nowrap; }
+.xbar button { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; border: 0; background: rgba(0,0,0,.25); color: #fff; cursor: pointer; font-size: .9rem; }
+@keyframes xb { to { background-position: -200% 0; } }
+.xchip { display: none; margin: 18px auto 0; padding: 9px 18px; border-radius: 999px; background: linear-gradient(90deg, rgba(168,30,39,.9), rgba(232,82,74,.9)); color: #fff; font: 600 .95rem var(--serif); text-decoration: none; box-shadow: 0 8px 30px rgba(216,67,61,.35); width: fit-content; }
+body.navi .xchip { display: block; }
+body.navi .plan.best { border-color: #e8524a; box-shadow: 0 30px 70px rgba(216,67,61,.22), 0 0 0 1px rgba(232,82,74,.5); }
+body.navi .plan.best::before { content: '🎄 Súper oferta de Navidad'; background: linear-gradient(90deg, #a81e27, #e8524a, #a81e27); color: #fff; letter-spacing: .12em; white-space: nowrap; animation: xg 2.4s ease-in-out infinite; }
+@keyframes xg { 50% { box-shadow: 0 0 22px rgba(232,82,74,.75); } }
+.plan .xn { display: none; color: #ffb3a8; font-size: .95rem; margin-top: 2px; }
+body.navi .plan .xn { display: block; }
+.plan.best .snow { position: absolute; inset: 0; overflow: hidden; border-radius: 18px; pointer-events: none; display: none; }
+body.navi .plan.best .snow { display: block; }
+.plan.best .snow i { position: absolute; top: -10px; width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,.75); animation: sn linear infinite; }
+@keyframes sn { to { transform: translateY(560px) translateX(14px); opacity: 0; } }
+.mcta { position: fixed; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); z-index: 60; display: flex; gap: 8px; padding: 8px; border-radius: 16px; background: rgba(14,10,5,.92); border: 1px solid var(--line); box-shadow: 0 12px 40px rgba(0,0,0,.6); backdrop-filter: blur(8px); transform: translateY(140%); transition: transform .35s; }
+.mcta.on { transform: none; }
+.mcta a { flex: 1; justify-content: center; padding: 12px 8px; font-size: .8rem; letter-spacing: .08em; white-space: nowrap; }
+@media (min-width: 900px) { .mcta { left: auto; right: 20px; width: 420px; } }
+@media (prefers-reduced-motion: reduce) { .xbar, body.navi .plan.best::before, .plan.best .snow i { animation: none; } }
 @media (prefers-reduced-motion: reduce) {
   .hero .bg { animation: none; } .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; }
 }
 </style>
 </head>
-<body>
+<body class="navi">
+<div class="xbar" id="xbar">🎄 <span>Súper oferta de Navidad: el curso completo a <b>US$5 al mes</b></span> <a href="#precios">Ver oferta ›</a><button aria-label="Cerrar" id="xbx">✕</button></div>
 
 <header class="hero">
   <div class="bg" aria-hidden="true"></div>
@@ -222,6 +246,7 @@ footer .brand img { width: 32px; }
       <a class="btn ghost" href="#viaje">Ver el plan de estudios</a>
     </div>
     <p class="note rv d3">8 semestres · 80 lecciones narradas · certificado de finalización</p>
+    <a class="xchip rv d3" href="#precios">🎄 Súper oferta de Navidad · curso completo a US$5 al mes</a>
   </div>
   <a class="scroll" href="#cita" aria-label="Bajar"></a>
 </header>
@@ -344,7 +369,7 @@ footer .brand img { width: 32px; }
     </div>
     <div class="plans">
       <div class="plan rv"><h3>Gratis</h3><div class="p">US$0</div><ul><li>Los 41 mundos del juego</li><li>Las dos primeras semanas de cada semestre</li></ul><a class="btn ghost" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Empezar</a></div>
-      <div class="plan best rv d1"><h3>Academia</h3><div class="p">US$5 <small>/ mes</small></div><ul><li>Los 8 semestres completos</li><li>80 lecciones narradas, lecturas, cuestionarios y exámenes</li><li>Cuaderno guardado en tu cuenta</li><li>Certificado de finalización sin costo</li></ul><a class="btn pri" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Suscribirme</a></div>
+      <div class="plan best rv d1"><span class="snow" aria-hidden="true"></span><h3>Academia</h3><div class="p">US$5 <small>/ mes</small></div><div class="xn">Menos que un café al mes ☕</div><ul><li>Los 8 semestres completos</li><li>80 lecciones narradas, lecturas, cuestionarios y exámenes</li><li>Cuaderno guardado en tu cuenta</li><li>Certificado de finalización sin costo</li><li>El juego de los 41 mundos (opcional)</li><li>En español y en inglés</li></ul><a class="btn pri" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#suscribirme">Suscribirme</a></div>
       <div class="plan rv d2"><h3>Docente / Aula</h3><div class="p">US$20 <small>/ mes</small></div><ul><li>Todo lo de la Academia</li><li>Aula de hasta 40 estudiantes</li><li>Panel de notas y seguimiento</li></ul><a class="btn ghost" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Elegir</a></div>
       <div class="plan rv d3"><h3>Institución / Universidad</h3><div class="p">A convenir</div><ul><li>Cuentas para cada estudiante</li><li>Panel de avance y cuadernos</li><li>Prueba gratis de 30 días</li></ul><a class="btn ghost" href="https://filosofiaparasereshumanos.com" target="_blank" rel="noopener">Contactar</a></div>
     </div>
@@ -425,6 +450,18 @@ footer .brand img { width: 32px; }
     if (au.paused) { au.play(); ico.setAttribute('d', PAUSE); btn.setAttribute('aria-label', 'Pausa'); } else { au.pause(); ico.setAttribute('d', PLAY); btn.setAttribute('aria-label', 'Escuchar'); }
   });
   bar.addEventListener('click', function (e) { if (!au || !au.duration) return; var r = bar.getBoundingClientRect(); au.currentTime = (e.clientX - r.left) / r.width * au.duration; });
+})();
+</script>
+
+<div class="mcta" id="mcta"><a class="btn ghost" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Empezar gratis</a><a class="btn pri" href="#precios">🎄 US$5 al mes</a></div>
+<script>
+(function () {
+  if (Date.now() >= Date.UTC(2027, 0, 7)) document.body.classList.remove('navi');
+  var x = document.getElementById('xbx'); if (x) x.onclick = function () { document.getElementById('xbar').style.display = 'none'; };
+  var sn = document.querySelector('.plan.best .snow'); if (sn) for (var i = 0; i < 18; i++) { var e = document.createElement('i'); e.style.left = (Math.random() * 100) + '%'; e.style.animationDuration = (5 + Math.random() * 6) + 's'; e.style.animationDelay = (-Math.random() * 10) + 's'; var z = 2 + Math.random() * 4; e.style.width = e.style.height = z + 'px'; sn.appendChild(e); }
+  var m = document.getElementById('mcta'), pr = document.getElementById('precios'), hero = document.querySelector('.hero');
+  function upd() { var y = window.scrollY, h = hero ? hero.offsetHeight : 600, r = pr ? pr.getBoundingClientRect() : null; var enPrecios = r && r.top < innerHeight && r.bottom > 0; m.classList.toggle('on', y > h * .8 && !enPrecios); }
+  addEventListener('scroll', upd, { passive: true }); upd();
 })();
 </script>
 </body>
