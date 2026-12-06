@@ -2,93 +2,427 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Curso de Filosofía · Academia de Filosofía para Seres Humanos</title>
-<meta name="description" content="Curso Académico de Filosofía en línea: 8 semestres, 80 lecciones narradas, lecturas de fuentes, exámenes y certificado de finalización. Desde US$5 al mes.">
+<meta name="description" content="Curso Académico de Filosofía en línea: 8 semestres, 80 lecciones narradas, lecturas de fuentes, exámenes y certificado de finalización. De Sumer a la filosofía contemporánea, desde el realismo de Aristóteles y Tomás de Aquino. Desde US$5 al mes.">
 <link rel="canonical" href="https://filosofiaparasereshumanos-ux.github.io/">
-<meta property="og:title" content="Curso de Filosofía · 8 semestres · 80 lecciones">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Curso de Filosofía · 8 semestres · 80 lecciones narradas">
+<meta property="og:description" content="Cinco mil años de pensamiento, de Sumer a Heidegger, explicados con claridad y rigor. Lecciones narradas, fuentes primarias, exámenes y certificado.">
 <meta property="og:image" content="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d0905">
+<link rel="icon" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 <style>
-:root { color-scheme: dark; }
+:root {
+  color-scheme: dark;
+  --bg: #0d0905; --bg2: #15100a; --ink: #f4ead6; --soft: #d9c9a6; --mute: #a8977a;
+  --gold: #e9c77a; --gold2: #c9922f; --line: rgba(233,199,122,.28);
+  --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; --display: 'Cinzel', Georgia, serif;
+}
 * { box-sizing: border-box; }
-body { margin: 0; background: #120d07; color: #f4ead6; font: 18px/1.6 Georgia, serif; }
-main { max-width: 900px; margin: 0 auto; padding: 0 16px 60px; }
-header { position: relative; min-height: 380px; display: grid; align-items: end; background: linear-gradient(180deg, rgba(18,13,7,.15), #120d07 92%), url(https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia.jpg) center/cover; padding: 40px 16px 30px; }
-header .in { max-width: 900px; margin: 0 auto; width: 100%; }
-.eye { color: #e9c77a; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; }
-h1 { font-size: clamp(2.2rem, 7vw, 3.6rem); line-height: 1.05; margin: 6px 0 10px; text-transform: uppercase; letter-spacing: .03em; }
-h2 { color: #e9c77a; font-weight: normal; font-size: 1.5rem; margin: 40px 0 10px; }
-a { color: #e9c77a; }
-.lead { font-size: 1.1rem; max-width: 680px; }
-.cta.gift { background: linear-gradient(#2f7a52, #1d5238); color: #fff4dc; }
-.xmas { margin: 30px 0 0; padding: 18px; border-radius: 14px; background: linear-gradient(120deg, rgba(20,70,45,.6), rgba(110,20,30,.55)); border: 1px solid rgba(233,199,122,.45); }
-.cta { display: inline-block; margin-top: 14px; padding: 13px 22px; border-radius: 12px; background: linear-gradient(#f0c56a, #c9922f); color: #1d1405; font-weight: bold; text-decoration: none; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
-.grid div { padding: 12px 14px; border-radius: 12px; background: rgba(233,187,92,.08); border: 1px solid rgba(216,178,90,.3); }
-.grid small { display: block; color: #cdb98f; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; }
-.plans { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-.plan { padding: 18px; border-radius: 14px; border: 1px solid rgba(216,178,90,.35); background: rgba(0,0,0,.25); }
-.plan.best { border-color: #e9bb5c; background: rgba(233,187,92,.1); }
-.plan b { font-size: 1.15rem; } .plan .p { display: block; color: #ffe6a8; font-size: 1.5rem; margin: 4px 0 8px; }
-.plan ul { padding-left: 18px; margin: 0; color: #e6d6b4; font-size: .95rem; }
-ol.sem { padding-left: 22px; } ol.sem li { margin: 6px 0; } ol.sem small { color: #cdb98f; display: block; }
-.fine { color: #b8a888; font-size: .9rem; }
-footer { border-top: 1px solid rgba(216,178,90,.25); margin-top: 50px; padding-top: 18px; font-size: .9rem; color: #b8a888; }
-footer a { margin-right: 14px; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 20px/1.6 var(--serif); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img { max-width: 100%; display: block; }
+a { color: var(--gold); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.eye { font-family: var(--display); color: var(--gold); letter-spacing: .32em; text-transform: uppercase; font-size: .72rem; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: .04em; margin: 0; }
+h2 { font-size: clamp(1.7rem, 4.6vw, 2.8rem); line-height: 1.12; margin: 10px 0 18px; }
+h2 em { font-family: var(--serif); font-style: italic; font-weight: 500; color: var(--gold); letter-spacing: 0; text-transform: none; }
+section { padding: clamp(70px, 11vw, 130px) 0; position: relative; }
+.center { text-align: center; }
+.lead { font-size: clamp(1.15rem, 2.6vw, 1.4rem); color: var(--soft); max-width: 720px; }
+.center .lead { margin-left: auto; margin-right: auto; }
+.orn { display: flex; align-items: center; justify-content: center; gap: 14px; color: var(--gold); margin: 0 auto 6px; }
+.orn::before, .orn::after { content: ''; width: 60px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+.orn::after { transform: scaleX(-1); }
+
+/* botones */
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 28px; border-radius: 999px; font: 600 .82rem/1 var(--display); letter-spacing: .16em; text-transform: uppercase; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s; }
+.btn.pri { background: linear-gradient(180deg, #f6d68a, #c9922f); color: #1d1405; box-shadow: 0 10px 40px rgba(233,170,70,.35), inset 0 1px 0 rgba(255,255,255,.5); }
+.btn.pri:hover { transform: translateY(-2px); box-shadow: 0 16px 50px rgba(233,170,70,.5), inset 0 1px 0 rgba(255,255,255,.5); }
+.btn.ghost { border: 1px solid rgba(233,199,122,.6); color: var(--ink); background: rgba(13,9,5,.35); backdrop-filter: blur(6px); }
+.btn.ghost:hover { background: rgba(233,199,122,.12); }
+.btn.gift { background: linear-gradient(180deg, #3d8f62, #1d5238); color: #fff4dc; box-shadow: 0 10px 36px rgba(40,120,80,.35); }
+
+/* portada */
+.hero { position: relative; min-height: 100svh; display: grid; align-items: center; padding: 110px 0 90px; overflow: hidden; isolation: isolate; }
+.hero .bg { position: absolute; inset: -4%; background: url(https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia.jpg) center 40%/cover; z-index: -3; animation: drift 38s ease-in-out infinite alternate; }
+.hero::before { content: ''; position: absolute; inset: 0; z-index: -2; background: radial-gradient(ellipse at 50% 35%, rgba(13,9,5,.15), rgba(13,9,5,.75) 70%), linear-gradient(180deg, rgba(13,9,5,.55) 0%, rgba(13,9,5,.2) 35%, rgba(13,9,5,.85) 85%, var(--bg) 100%); }
+#dust { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+@keyframes drift { from { transform: scale(1.04) translate(0, 0); } to { transform: scale(1.14) translate(-1.5%, -2%); } }
+.hero .in { text-align: center; }
+.logo { width: 74px; margin: 0 auto 18px; filter: drop-shadow(0 4px 18px rgba(0,0,0,.6)); }
+.hero h1 { font-size: clamp(2.6rem, 10vw, 6.2rem); line-height: .98; margin: 16px 0 6px; text-shadow: 0 4px 40px rgba(0,0,0,.7); background: linear-gradient(180deg, #fff6e0 30%, #e9c77a 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero .sub { font-style: italic; font-size: clamp(1.25rem, 3.4vw, 1.75rem); color: #f1e2c0; margin: 8px auto 0; max-width: 760px; text-shadow: 0 2px 20px rgba(0,0,0,.8); }
+.hero .ctas { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 34px; }
+.hero .note { margin-top: 16px; font-size: .95rem; color: var(--soft); text-shadow: 0 2px 12px rgba(0,0,0,.9); }
+.scroll { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); width: 24px; height: 38px; border: 1px solid rgba(233,199,122,.6); border-radius: 14px; }
+.scroll::after { content: ''; position: absolute; left: 50%; top: 7px; width: 3px; height: 8px; margin-left: -1.5px; border-radius: 2px; background: var(--gold); animation: sc 2s infinite; }
+@keyframes sc { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(12px); } }
+
+/* cita */
+.quote { background: radial-gradient(ellipse at center, #1c140a 0%, var(--bg) 70%); }
+.quote blockquote { margin: 0 auto; max-width: 900px; text-align: center; font-style: italic; font-size: clamp(1.7rem, 5vw, 3rem); line-height: 1.25; color: #fff3d6; }
+.quote cite { display: block; margin-top: 18px; font: normal .78rem var(--display); letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+
+/* cifras */
+.nums { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.nums div { padding: 34px 10px; text-align: center; }
+.nums div + div { border-left: 1px solid var(--line); }
+.nums b { display: block; font: 600 clamp(2.4rem, 7vw, 4rem)/1 var(--display); color: var(--gold); }
+.nums span { display: block; margin-top: 8px; font-size: 1rem; color: var(--soft); }
+
+/* manifiesto */
+.why { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(30px, 6vw, 80px); align-items: center; }
+.why .img { position: relative; border-radius: 6px; overflow: hidden; box-shadow: 0 40px 80px rgba(0,0,0,.6); aspect-ratio: 4/5; }
+.why .img img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.06); transition: transform 6s ease; }
+.why .img.vis img { transform: scale(1); }
+.why .img::after { content: ''; position: absolute; inset: 12px; border: 1px solid rgba(233,199,122,.45); pointer-events: none; }
+.pillars { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 18px; }
+.pillars li { padding-left: 46px; position: relative; }
+.pillars li::before { content: attr(data-n); position: absolute; left: 0; top: 2px; font: 600 .8rem var(--display); color: var(--gold); border: 1px solid var(--line); width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; }
+.pillars b { font-family: var(--display); font-weight: 600; font-size: .95rem; letter-spacing: .06em; display: block; color: #fff3d6; }
+.pillars span { color: var(--soft); font-size: 1.05rem; }
+
+/* el viaje: semestres */
+.journey { background: linear-gradient(180deg, var(--bg), var(--bg2) 20%, var(--bg2) 80%, var(--bg)); }
+.sems { position: relative; margin-top: 50px; }
+.sems::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: linear-gradient(180deg, transparent, var(--gold) 6%, var(--gold) 94%, transparent); opacity: .45; }
+.sem { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; margin-bottom: 70px; position: relative; }
+.sem:last-child { margin-bottom: 0; }
+.sem::before { content: attr(data-n); position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 46px; height: 46px; border-radius: 50%; background: var(--bg2); border: 1px solid var(--gold); color: var(--gold); font: 600 .95rem/44px var(--display); text-align: center; box-shadow: 0 0 0 6px var(--bg2), 0 0 24px rgba(233,199,122,.35); z-index: 1; }
+.sem:nth-child(even) .pic { order: 2; }
+.sem .pic { border-radius: 6px; overflow: hidden; aspect-ratio: 16/10; box-shadow: 0 30px 60px rgba(0,0,0,.55); position: relative; }
+.sem .pic img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s ease; }
+.sem:hover .pic img { transform: scale(1.04); }
+.sem .txt small { font-family: var(--display); color: var(--gold); letter-spacing: .26em; font-size: .7rem; text-transform: uppercase; }
+.sem .txt h3 { font-size: clamp(1.3rem, 3vw, 1.75rem); margin: 6px 0 10px; color: #fff3d6; }
+.sem .txt p { margin: 0; color: var(--soft); font-size: 1.08rem; }
+.sem .txt .who { margin-top: 10px; font-style: italic; color: var(--mute); font-size: 1rem; }
+
+/* cada semana */
+.week { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 40px; }
+.card { padding: 26px 24px; border-radius: 14px; background: linear-gradient(180deg, rgba(233,199,122,.07), rgba(233,199,122,.02)); border: 1px solid var(--line); transition: transform .3s, border-color .3s, background .3s; }
+.card:hover { transform: translateY(-4px); border-color: rgba(233,199,122,.6); background: linear-gradient(180deg, rgba(233,199,122,.12), rgba(233,199,122,.03)); }
+.card i { font-style: normal; font-size: 1.7rem; display: block; margin-bottom: 10px; }
+.card b { font-family: var(--display); font-weight: 600; font-size: .92rem; letter-spacing: .06em; color: #fff3d6; display: block; margin-bottom: 6px; }
+.card span { color: var(--soft); font-size: 1.02rem; line-height: 1.5; display: block; }
+
+/* escucha */
+.listen { display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: center; max-width: 820px; margin: 46px auto 0; padding: 26px 30px; border-radius: 18px; background: rgba(0,0,0,.35); border: 1px solid var(--line); }
+.play { width: 74px; height: 74px; border-radius: 50%; border: 0; cursor: pointer; background: radial-gradient(circle at 35% 30%, #fde3a0, #c9922f); box-shadow: 0 0 0 8px rgba(233,199,122,.12), 0 10px 30px rgba(233,170,70,.4); display: grid; place-items: center; transition: transform .2s; }
+.play:hover { transform: scale(1.05); }
+.play svg { width: 26px; height: 26px; fill: #1d1405; }
+.listen b { font-family: var(--display); font-weight: 600; letter-spacing: .05em; font-size: 1rem; }
+.listen p { margin: 4px 0 10px; color: var(--soft); font-size: 1.02rem; }
+.bar { height: 4px; border-radius: 4px; background: rgba(233,199,122,.18); overflow: hidden; cursor: pointer; }
+.bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #c9922f, #f6d68a); }
+
+/* juego */
+.game .box { position: relative; border-radius: 22px; overflow: hidden; min-height: 460px; display: grid; align-items: end; isolation: isolate; box-shadow: 0 40px 90px rgba(0,0,0,.6); }
+.game .box > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.game .box::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(13,9,5,.92) 0%, rgba(13,9,5,.6) 50%, rgba(13,9,5,.1) 100%); }
+.game .in { padding: clamp(28px, 6vw, 64px); max-width: 620px; }
+.game p { color: var(--soft); }
+
+/* regalo */
+.xmas { border-radius: 22px; padding: clamp(28px, 6vw, 56px); display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: center; background: radial-gradient(ellipse at 0% 0%, rgba(61,143,98,.45), transparent 60%), radial-gradient(ellipse at 100% 100%, rgba(150,30,40,.45), transparent 60%), #120d07; border: 1px solid rgba(233,199,122,.4); }
+.xmas p { color: var(--soft); margin: 0; }
+.xmas img { width: 220px; border-radius: 12px; box-shadow: 0 20px 50px rgba(0,0,0,.5); transform: rotate(3deg); }
+
+/* precios */
+.plans { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 46px; align-items: stretch; }
+.plan { padding: 30px 24px; border-radius: 18px; border: 1px solid var(--line); background: rgba(0,0,0,.28); display: flex; flex-direction: column; }
+.plan.best { border-color: var(--gold); background: linear-gradient(180deg, rgba(233,199,122,.14), rgba(233,199,122,.03)); box-shadow: 0 30px 70px rgba(233,170,70,.15); position: relative; transform: translateY(-10px); }
+.plan.best.rv:not(.vis) { transform: translateY(18px); }
+.plan.best::before { content: 'Recomendado'; position: absolute; top: -13px; left: 50%; transform: translateX(-50%); padding: 5px 14px; border-radius: 999px; background: linear-gradient(180deg, #f6d68a, #c9922f); color: #1d1405; font: 600 .62rem var(--display); letter-spacing: .2em; text-transform: uppercase; white-space: nowrap; }
+.plan h3 { font-size: .95rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+.plan .p { font: 600 2.1rem/1.1 var(--display); color: #fff3d6; margin: 12px 0 4px; }
+.plan .p small { font-size: .9rem; color: var(--soft); font-weight: 400; }
+.plan ul { list-style: none; padding: 0; margin: 16px 0 22px; color: var(--soft); font-size: 1.02rem; flex: 1; }
+.plan li { padding-left: 24px; position: relative; margin: 8px 0; line-height: 1.4; }
+.plan li::before { content: '✦'; position: absolute; left: 0; color: var(--gold); font-size: .8rem; top: 3px; }
+.plan .btn { justify-content: center; padding: 14px 18px; }
+.fine { color: var(--mute); font-size: .95rem; max-width: 900px; margin: 14px auto 0; }
+
+/* preguntas */
+.faq { max-width: 820px; margin: 40px auto 0; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { cursor: pointer; list-style: none; padding: 22px 40px 22px 0; position: relative; font: 600 1.02rem var(--display); letter-spacing: .03em; color: #fff3d6; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); color: var(--gold); font: 400 1.6rem var(--serif); transition: transform .3s; }
+.faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq details p { margin: 0 0 22px; color: var(--soft); }
+
+/* cierre */
+.final { text-align: center; overflow: hidden; isolation: isolate; }
+.final .bg { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--bg), rgba(13,9,5,.6) 30%, rgba(13,9,5,.6) 70%, var(--bg)), url(https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-2.jpg) center/cover; opacity: .55; }
+.final blockquote { font-style: italic; font-size: clamp(1.4rem, 4vw, 2.2rem); max-width: 780px; margin: 0 auto 30px; line-height: 1.3; }
+.final cite { display: block; margin-top: 10px; font: normal .74rem var(--display); letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+
+footer { border-top: 1px solid var(--line); padding: 40px 0 60px; font-size: .98rem; color: var(--mute); }
+footer .links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-bottom: 14px; }
+footer .brand { display: flex; align-items: center; gap: 12px; margin-top: 20px; }
+footer .brand img { width: 32px; }
+
+/* aparición suave */
+.rv { opacity: 0; transform: translateY(28px); transition: opacity 1s ease, transform 1s cubic-bezier(.2,.7,.2,1); }
+.rv.vis { opacity: 1; transform: none; }
+.plan.best.rv.vis { transform: translateY(-10px); }
+.d1 { transition-delay: .12s; } .d2 { transition-delay: .24s; } .d3 { transition-delay: .36s; }
+
+@media (max-width: 900px) {
+  .why { grid-template-columns: 1fr; }
+  .why .img { aspect-ratio: 16/11; }
+  .plans { grid-template-columns: 1fr 1fr; }
+  .plan.best, .plan.best.rv.vis { transform: none; }
+}
+@media (max-width: 720px) {
+  body { font-size: 19px; }
+  .nums { grid-template-columns: 1fr 1fr; }
+  .nums div:nth-child(3) { border-left: 0; }
+  .nums div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .sems::before { left: 22px; }
+  .sem { grid-template-columns: 1fr; gap: 16px; padding-left: 58px; margin-bottom: 50px; }
+  .sem::before { left: 22px; top: 0; transform: translate(-50%, 0); }
+  .sem:nth-child(even) .pic { order: 0; }
+  .listen { grid-template-columns: 1fr; text-align: center; padding: 24px 20px; }
+  .listen .play { margin: 0 auto; }
+  .xmas { grid-template-columns: 1fr; }
+  .xmas img { width: 70%; margin: 0 auto; }
+  .plans { grid-template-columns: 1fr; }
+  .game .box::before { background: linear-gradient(0deg, rgba(13,9,5,.95) 0%, rgba(13,9,5,.75) 55%, rgba(13,9,5,.15) 100%); }
+  .btn { padding: 15px 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero .bg { animation: none; } .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; }
+}
 </style>
 </head>
 <body>
-<header><div class="in">
-  <div class="eye">Academia de Filosofía para Seres Humanos</div>
-  <h1>Curso de Filosofía</h1>
-  <p class="lead">Curso académico en línea de <b>8 semestres y 80 lecciones narradas</b>, de Sumer a la filosofía contemporánea, con énfasis en la metafísica y la escolástica, desde el realismo filosófico de Aristóteles y Tomás de Aquino.</p>
-  <a class="cta" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Empezar el curso</a> <a class="cta gift" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#regalo">🎁 Regalar para Navidad</a>
-</div></header>
-<main>
-  <h2>Ficha del programa</h2>
-  <div class="grid">
-    <div><small>Duración</small>8 semestres de 10 semanas</div>
-    <div><small>Carga horaria</small>400 horas cronológicas</div>
-    <div><small>Unidades</small>80 lecciones narradas</div>
-    <div><small>Modalidad</small>En línea, a tu ritmo</div>
-    <div><small>Evaluación</small>Cuestionarios, 8 exámenes, examen integral y ensayo</div>
-    <div><small>Certificación</small>Certificado de finalización con código verificable, sin costo</div>
-    <div><small>Idioma</small>Español</div>
-    <div><small>Requisitos</small>Ninguno: desde los 15 años</div>
+
+<header class="hero">
+  <div class="bg" aria-hidden="true"></div>
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="wrap in">
+    <img class="logo rv" src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/marketing/logo-filosofia-para-seres-humanos.png" alt="Filosofía para Seres Humanos">
+    <div class="eye rv d1">Academia de Filosofía para Seres Humanos</div>
+    <h1 class="rv d1">Curso de Filosofía</h1>
+    <p class="sub rv d2">Cinco mil años de pensamiento, de las tablillas de Sumer a Heidegger, explicados con claridad y con rigor.</p>
+    <div class="ctas rv d3">
+      <a class="btn pri" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Empezar gratis</a>
+      <a class="btn ghost" href="#viaje">Ver el plan de estudios</a>
+    </div>
+    <p class="note rv d3">8 semestres · 80 lecciones narradas · certificado de finalización</p>
   </div>
+  <a class="scroll" href="#cita" aria-label="Bajar"></a>
+</header>
 
-  <h2>Qué incluye cada semana</h2>
-  <p>Una lección narrada por el Guía y una profundización narrada de unos 15 minutos; la lectura comentada de fragmentos y una fuente primaria larga (unas 3.000 palabras, en traducción propia con su numeración canónica) con guía de lectura; un comentario de texto guiado con rúbrica; un cuestionario de 10 preguntas; un caso para pensar; una reflexión escrita y la visita a la época correspondiente en el juego <i>Odisea de la Razón</i>. Unas 4,5 horas de estudio por semana. Cada semestre termina con un examen; el curso, con un examen integral y un ensayo final.</p>
-
-  <h2>Plan de estudios</h2>
-  <ol class="sem">
-    <li><b>Los orígenes del pensar</b><small>Sumer, Egipto, la India, China y Persia; los presocráticos y el paso del mito al logos.</small></li>
-    <li><b>Platón y Aristóteles</b><small>La teoría de las Ideas; sustancia, acto y potencia, las cuatro causas y el motor inmóvil.</small></li>
-    <li><b>Helenismo y neoplatonismo</b><small>Estoicos, epicúreos y escépticos; Plotino, lo Uno y Proclo.</small></li>
-    <li><b>Patrística y primera escolástica</b><small>Agustín, Boecio, Dionisio, Eriúgena, Anselmo; Avicena, Averroes y Maimónides.</small></li>
-    <li><b>La alta escolástica</b><small>Alberto Magno, Tomás de Aquino, Buenaventura, Escoto y Ockham.</small></li>
-    <li><b>Escolástica tardía y racionalismo</b><small>La Escuela de Salamanca y Suárez; Descartes, Spinoza y Leibniz.</small></li>
-    <li><b>Empirismo, Kant e idealismo</b><small>Locke, Berkeley y Hume; Kant; Fichte, Schelling y Hegel.</small></li>
-    <li><b>La metafísica contemporánea</b><small>Nietzsche, Husserl, Heidegger; la filosofía analítica, la neoescolástica, Zubiri y el pensamiento latinoamericano.</small></li>
-  </ol>
-
-  <div class="xmas"><h2 style="margin-top:0">🎄 Regala filosofía esta Navidad</h2><p>Compra el curso para otra persona: 3 o 12 meses, pago único y sin renovación. Recibes al instante un código y una tarjeta navideña para enviar por WhatsApp o imprimir. Quien lo recibe lo canjea con su cuenta.</p><a class="cta gift" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#regalo">🎁 Regalar el curso</a></div>
-
-  <h2>Precios</h2>
-  <div class="plans">
-    <div class="plan"><b>Gratis</b><span class="p">US$0</span><ul><li>Los 40 mundos del juego</li><li>Las dos primeras semanas de cada semestre</li></ul></div>
-    <div class="plan best"><b>Academia</b><span class="p">US$5 / mes</span><ul><li>Los 8 semestres completos</li><li>80 lecciones narradas, lecturas, cuestionarios y exámenes</li><li>Cuaderno guardado en tu cuenta</li><li>Certificado de finalización sin costo</li></ul></div>
-    <div class="plan"><b>Docente / Aula</b><span class="p">US$20 / mes</span><ul><li>Todo lo de la Academia</li><li>Aula de hasta 40 estudiantes</li><li>Panel de notas y seguimiento</li></ul></div>
-    <div class="plan"><b>Institución / Universidad</b><span class="p">A convenir</span><ul><li>Cuentas para cada estudiante</li><li>Panel de avance y cuadernos</li><li>Prueba gratis de 30 días</li></ul></div>
+<section class="quote" id="cita">
+  <div class="wrap rv">
+    <div class="orn">✦</div>
+    <blockquote>«Todos los hombres desean por naturaleza saber.»<cite>Aristóteles · Metafísica I, 1</cite></blockquote>
   </div>
-  <p class="fine">Precios en dólares estadounidenses; según tu país pueden sumarse impuestos, que se muestran antes de pagar. Las suscripciones se renuevan automáticamente cada mes y puedes cancelarlas cuando quieras desde la Academia o desde el correo de confirmación; el acceso sigue hasta el final del período pagado. Reembolso dentro de los 14 días siguientes a cada pago: ver la <a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/reembolsos.html">política de reembolso</a>.</p>
-  <p class="fine">Nuestro proceso de pedidos lo gestiona nuestro revendedor en línea <b>Paddle.com</b>. Paddle.com es el comerciante registrado (<i>Merchant of Record</i>) de todos nuestros pedidos y atiende las consultas sobre pagos y las devoluciones.</p>
-  <p class="fine">Programa de formación libre. El certificado acredita la finalización del programa de la Academia; no es un título universitario ni está reconocido por un ministerio de educación.</p>
+</section>
 
-  <footer>
-    <p><a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html">Jugar Odisea de la Razón</a><a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/terminos.html">Términos y condiciones</a><a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/reembolsos.html">Política de reembolso</a><a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/privacidad.html">Privacidad</a><a href="https://filosofiaparasereshumanos.com" target="_blank" rel="noopener">Contacto</a></p>
-    <p>Filosofía para Seres Humanos · <a href="https://filosofiaparasereshumanos.com" target="_blank" rel="noopener">filosofiaparasereshumanos.com</a></p>
-  </footer>
-</main>
+<div class="wrap">
+  <div class="nums rv">
+    <div><b data-n="8">8</b><span>semestres</span></div>
+    <div><b data-n="80">80</b><span>lecciones narradas</span></div>
+    <div><b data-n="400">400</b><span>horas cronológicas</span></div>
+    <div><b data-n="1">1</b><span>certificado verificable</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap why">
+    <div class="img rv"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-5.jpg" alt="Maestros de la escolástica en una biblioteca medieval" loading="lazy"></div>
+    <div>
+      <div class="eye rv">El enfoque</div>
+      <h2 class="rv">Pensar la realidad <em>tal como es</em></h2>
+      <p class="lead rv">Un curso académico completo, con énfasis en la metafísica y la escolástica, desde el realismo filosófico de Aristóteles y Tomás de Aquino. No es un resumen de opiniones: es un camino ordenado para aprender a pensar.</p>
+      <ul class="pillars">
+        <li class="rv" data-n="I"><b>Las fuentes, de primera mano</b><span>Cada semana lees una fuente primaria larga, unas 3.000 palabras en traducción propia con su numeración canónica, con guía de lectura.</span></li>
+        <li class="rv d1" data-n="II"><b>Un maestro que te habla</b><span>El Guía explica cada lección con su voz y la profundiza en una segunda narración de unos 15 minutos. Puedes escucharla mientras caminas.</span></li>
+        <li class="rv d2" data-n="III"><b>Rigor que se evalúa</b><span>Cuestionarios, comentario de texto con rúbrica, un examen por semestre, examen integral y ensayo final.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="journey" id="viaje">
+  <div class="wrap">
+    <div class="center">
+      <div class="eye rv">Plan de estudios</div>
+      <h2 class="rv">Un viaje de <em>cinco mil años</em> en ocho semestres</h2>
+      <p class="lead rv">Diez semanas por semestre, a tu ritmo. Cada etapa prepara la siguiente, como los capítulos de una sola gran conversación.</p>
+    </div>
+    <div class="sems">
+      <article class="sem rv" data-n="I"><div class="pic"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-1.jpg" alt="" loading="lazy"></div><div class="txt"><small>Primer semestre</small><h3>Los orígenes del pensar</h3><p>Sumer, Egipto, la India, China y Persia; los presocráticos y el paso del mito al logos.</p><div class="who">Gilgamesh · Tales · Heráclito · Parménides</div></div></article>
+      <article class="sem rv" data-n="II"><div class="pic"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-2.jpg" alt="" loading="lazy"></div><div class="txt"><small>Segundo semestre</small><h3>Platón y Aristóteles</h3><p>La teoría de las Ideas; sustancia, acto y potencia, las cuatro causas y el motor inmóvil.</p><div class="who">Sócrates · Platón · Aristóteles</div></div></article>
+      <article class="sem rv" data-n="III"><div class="pic"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-3.jpg" alt="" loading="lazy"></div><div class="txt"><small>Tercer semestre</small><h3>Helenismo y neoplatonismo</h3><p>Estoicos, epicúreos y escépticos; Plotino, lo Uno y Proclo.</p><div class="who">Epicuro · Séneca · Marco Aurelio · Plotino</div></div></article>
+      <article class="sem rv" data-n="IV"><div class="pic"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-4.jpg" alt="" loading="lazy"></div><div class="txt"><small>Cuarto semestre</small><h3>Patrística y primera escolástica</h3><p>Agustín, Boecio, Dionisio, Eriúgena, Anselmo; Avicena, Averroes y Maimónides.</p><div class="who">Agustín · Boecio · Anselmo · Avicena</div></div></article>
+      <article class="sem rv" data-n="V"><div class="pic"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-5.jpg" alt="" loading="lazy"></div><div class="txt"><small>Quinto semestre</small><h3>La alta escolástica</h3><p>Alberto Magno, Tomás de Aquino, Buenaventura, Escoto y Ockham.</p><div class="who">El corazón del curso: el ser, la esencia y las cinco vías</div></div></article>
+      <article class="sem rv" data-n="VI"><div class="pic"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-6.jpg" alt="" loading="lazy"></div><div class="txt"><small>Sexto semestre</small><h3>Escolástica tardía y racionalismo</h3><p>La Escuela de Salamanca y Suárez; Descartes, Spinoza y Leibniz.</p><div class="who">Vitoria · Suárez · Descartes · Leibniz</div></div></article>
+      <article class="sem rv" data-n="VII"><div class="pic"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-7.jpg" alt="" loading="lazy"></div><div class="txt"><small>Séptimo semestre</small><h3>Empirismo, Kant e idealismo</h3><p>Locke, Berkeley y Hume; Kant; Fichte, Schelling y Hegel.</p><div class="who">Hume · Kant · Hegel</div></div></article>
+      <article class="sem rv" data-n="VIII"><div class="pic"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-8.jpg" alt="" loading="lazy"></div><div class="txt"><small>Octavo semestre</small><h3>La metafísica contemporánea</h3><p>Nietzsche, Husserl, Heidegger; la filosofía analítica, la neoescolástica, Zubiri y el pensamiento latinoamericano.</p><div class="who">Nietzsche · Heidegger · Gilson · Zubiri</div></div></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="center">
+      <div class="eye rv">Cada semana</div>
+      <h2 class="rv">Una lección que <em>se escucha, se lee y se piensa</em></h2>
+      <p class="lead rv">Unas 4,5 horas de estudio por semana, ordenadas para que aprendas de verdad.</p>
+    </div>
+    <div class="week">
+      <div class="card rv"><i>🎧</i><b>Lección narrada</b><span>El Guía explica el tema con su voz, con claridad y sin prisa.</span></div>
+      <div class="card rv d1"><i>📚</i><b>Profundización</b><span>Una segunda narración de unos 15 minutos que lleva el tema más lejos.</span></div>
+      <div class="card rv d2"><i>📜</i><b>Lectura comentada</b><span>Fragmentos de los textos, con su referencia exacta.</span></div>
+      <div class="card rv"><i>📖</i><b>Fuente primaria</b><span>Unas 3.000 palabras del autor, en traducción propia, con guía de lectura.</span></div>
+      <div class="card rv d1"><i>🖋️</i><b>Comentario de texto</b><span>Guiado paso a paso y evaluado con rúbrica.</span></div>
+      <div class="card rv d2"><i>✅</i><b>Cuestionario</b><span>Diez preguntas con su explicación para fijar lo aprendido.</span></div>
+      <div class="card rv"><i>⚖️</i><b>Un caso para pensar</b><span>La teoría aplicada a una situación real de la vida.</span></div>
+      <div class="card rv d1"><i>✍️</i><b>Reflexión escrita</b><span>Tu cuaderno queda guardado en tu cuenta.</span></div>
+      <div class="card rv d2"><i>🌍</i><b>Visita a la época</b><span>Recorre el mundo de esa semana en el juego <em>Odisea de la Razón</em>.</span></div>
+    </div>
+    <div class="listen rv">
+      <button class="play" id="play" aria-label="Escuchar"><svg viewBox="0 0 24 24"><path id="ico" d="M8 5v14l11-7z"/></svg></button>
+      <div>
+        <b>Escucha al Guía</b>
+        <p>El comienzo de la primera lección: «¿Qué es filosofar? El asombro, el mito y el logos».</p>
+        <div class="bar" id="bar"><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="game">
+  <div class="wrap">
+    <div class="box rv">
+      <img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/sem-3.jpg" alt="" loading="lazy">
+      <div class="in">
+        <div class="eye">Incluido · gratis</div>
+        <h2>Y además, <em>un mundo para recorrer</em></h2>
+        <p>El curso se acompaña de <i>Odisea de la Razón</i>, un juego en 3D en el navegador: 41 épocas y más de 240 pensadores con quienes conversar y debatir, de Sumer a nuestros días. Cada semana del curso te invita a visitar su época.</p>
+        <a class="btn ghost" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html">Jugar ahora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="xmas rv">
+      <div>
+        <div class="eye" style="color:#f3d58c">🎄 Regalo de Navidad</div>
+        <h2>Regala <em>filosofía</em> esta Navidad</h2>
+        <p>Compra el curso para otra persona: 3 o 12 meses, pago único y sin renovación. Recibes al instante un código y una tarjeta navideña para enviar por WhatsApp o imprimir. Quien lo recibe lo canjea con su cuenta.</p>
+        <p style="margin-top:22px"><a class="btn gift" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#regalo">🎁 Regalar el curso</a></p>
+      </div>
+      <img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/img/academia/regalo.jpg" alt="Tarjeta de regalo del curso" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="precios" style="padding-top:20px">
+  <div class="wrap">
+    <div class="center">
+      <div class="eye rv">Precios</div>
+      <h2 class="rv">Empieza gratis, <em>sigue cuando quieras</em></h2>
+      <p class="lead rv">Las dos primeras semanas de cada semestre son gratis.</p>
+    </div>
+    <div class="plans">
+      <div class="plan rv"><h3>Gratis</h3><div class="p">US$0</div><ul><li>Los 41 mundos del juego</li><li>Las dos primeras semanas de cada semestre</li></ul><a class="btn ghost" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Empezar</a></div>
+      <div class="plan best rv d1"><h3>Academia</h3><div class="p">US$5 <small>/ mes</small></div><ul><li>Los 8 semestres completos</li><li>80 lecciones narradas, lecturas, cuestionarios y exámenes</li><li>Cuaderno guardado en tu cuenta</li><li>Certificado de finalización sin costo</li></ul><a class="btn pri" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Suscribirme</a></div>
+      <div class="plan rv d2"><h3>Docente / Aula</h3><div class="p">US$20 <small>/ mes</small></div><ul><li>Todo lo de la Academia</li><li>Aula de hasta 40 estudiantes</li><li>Panel de notas y seguimiento</li></ul><a class="btn ghost" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Elegir</a></div>
+      <div class="plan rv d3"><h3>Institución / Universidad</h3><div class="p">A convenir</div><ul><li>Cuentas para cada estudiante</li><li>Panel de avance y cuadernos</li><li>Prueba gratis de 30 días</li></ul><a class="btn ghost" href="https://filosofiaparasereshumanos.com" target="_blank" rel="noopener">Contactar</a></div>
+    </div>
+    <p class="fine">Precios en dólares estadounidenses; según tu país pueden sumarse impuestos, que se muestran antes de pagar. Las suscripciones se renuevan automáticamente cada mes y puedes cancelarlas cuando quieras desde la Academia o desde el correo de confirmación; el acceso sigue hasta el final del período pagado. Reembolso dentro de los 14 días siguientes a cada pago: ver la <a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/reembolsos.html">política de reembolso</a>.</p>
+    <p class="fine">Nuestro proceso de pedidos lo gestiona nuestro revendedor en línea <b>Paddle.com</b>. Paddle.com es el comerciante registrado (<i>Merchant of Record</i>) de todos nuestros pedidos y atiende las consultas sobre pagos y las devoluciones.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="center">
+      <div class="eye rv">Preguntas frecuentes</div>
+      <h2 class="rv">Lo que suele <em>preguntarse</em></h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>¿Necesito saber filosofía antes de empezar?</summary><p>No. El curso empieza desde el principio y explica cada concepto antes de usarlo. Está pensado para cualquier persona desde los 15 años.</p></details>
+      <details><summary>¿Cuánto tiempo necesito?</summary><p>Unas 4,5 horas por semana. Son 8 semestres de 10 semanas, en total 400 horas cronológicas, y avanzas a tu ritmo: puedes ir más rápido o hacer pausas.</p></details>
+      <details><summary>¿Qué es el certificado?</summary><p>Al completar el programa recibes un certificado de finalización con código verificable, sin costo. Acredita la finalización del programa de la Academia; no es un título universitario ni está reconocido por un ministerio de educación.</p></details>
+      <details><summary>¿Puedo cancelar cuando quiera?</summary><p>Sí. La suscripción se renueva cada mes y la cancelas desde la Academia o desde el correo de confirmación. El acceso sigue hasta el final del período pagado, y tienes 14 días después de cada pago para pedir el reembolso.</p></details>
+      <details><summary>¿Desde qué enfoque se enseña?</summary><p>Desde el realismo filosófico de Aristóteles y Tomás de Aquino, con énfasis en la metafísica y la escolástica. Cada autor se expone con fidelidad, en sus propias palabras, y luego se piensa con criterio.</p></details>
+      <details><summary>¿Funciona en el celular?</summary><p>Sí. Todo funciona en el navegador del celular, la tableta o el computador, sin instalar nada. Las lecciones narradas se pueden escuchar como un pódcast.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="wrap rv">
+    <div class="orn">✦</div>
+    <blockquote>«El estudio de la filosofía no busca saber qué pensaron los hombres, sino cuál es la verdad de las cosas.»<cite>Tomás de Aquino · Comentario a «Sobre el cielo» I, lección 22</cite></blockquote>
+    <a class="btn pri" href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html#academia">Empezar el curso gratis</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index.html">Jugar Odisea de la Razón</a>
+      <a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/terminos.html">Términos y condiciones</a>
+      <a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/reembolsos.html">Política de reembolso</a>
+      <a href="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/privacidad.html">Privacidad</a>
+      <a href="https://filosofiaparasereshumanos.com" target="_blank" rel="noopener">Contacto</a>
+    </div>
+    <p>Programa de formación libre. El certificado acredita la finalización del programa de la Academia; no es un título universitario ni está reconocido por un ministerio de educación.</p>
+    <div class="brand"><img src="https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/marketing/logo-filosofia-para-seres-humanos.png" alt=""><span>Filosofía para Seres Humanos · <a href="https://filosofiaparasereshumanos.com" target="_blank" rel="noopener">filosofiaparasereshumanos.com</a></span></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // aparición al bajar
+  var els = document.querySelectorAll('.rv, .why .img');
+  function count(box) { box.querySelectorAll('b[data-n]').forEach(function (b) { var n = +b.dataset.n, t0 = performance.now(); (function f(t) { var k = Math.min(1, Math.max(0, (t - t0) / 1600)); b.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); })(t0); }); }
+  if ('IntersectionObserver' in window && !calm) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); if (e.target.classList.contains('nums')) count(e.target); } }); }, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (el) { io.observe(el); });
+  } else els.forEach(function (el) { el.classList.add('vis'); });
+  // polvo de oro en la portada
+  var cv = document.getElementById('dust');
+  if (cv && cv.getContext && !calm) {
+    var c = cv.getContext('2d'), W, H, P = [];
+    var size = function () { var r = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * r; cv.height = H * r; c.setTransform(r, 0, 0, r, 0, 0); };
+    size(); addEventListener('resize', size);
+    for (var i = 0; i < (innerWidth < 600 ? 45 : 90); i++) P.push({ x: Math.random(), y: Math.random(), r: .5 + Math.random() * 1.8, s: .00012 + Math.random() * .00035, w: Math.random() * 6.28, a: .25 + Math.random() * .6 });
+    var vis = true; if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { vis = e[0].isIntersecting; }).observe(cv);
+    (function loop(t) {
+      if (vis) { c.clearRect(0, 0, W, H); P.forEach(function (p) { p.y -= p.s * 16; if (p.y < -.02) { p.y = 1.02; p.x = Math.random(); } var x = (p.x + Math.sin(t / 3000 + p.w) * .01) * W, y = p.y * H, tw = .6 + .4 * Math.sin(t / 700 + p.w * 3);
+        var g = c.createRadialGradient(x, y, 0, x, y, p.r * 4); g.addColorStop(0, 'rgba(255,226,160,' + (p.a * tw) + ')'); g.addColorStop(1, 'rgba(255,200,110,0)'); c.fillStyle = g; c.beginPath(); c.arc(x, y, p.r * 4, 0, 6.29); c.fill(); }); }
+      requestAnimationFrame(loop);
+    })(0);
+  }
+  // escuchar al Guía: el comienzo de la primera lección
+  var btn = document.getElementById('play'), bar = document.getElementById('bar'), ico = document.getElementById('ico'), au;
+  var PLAY = 'M8 5v14l11-7z', PAUSE = 'M6 5h4v14H6zM14 5h4v14h-4z';
+  btn.addEventListener('click', function () {
+    if (!au) { au = new Audio('https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/audio/academia/s1-01-1.mp3'); au.ontimeupdate = function () { bar.firstElementChild.style.width = (au.currentTime / (au.duration || 1) * 100) + '%'; }; au.onended = function () { ico.setAttribute('d', PLAY); btn.setAttribute('aria-label', 'Escuchar'); }; }
+    if (au.paused) { au.play(); ico.setAttribute('d', PAUSE); btn.setAttribute('aria-label', 'Pausa'); } else { au.pause(); ico.setAttribute('d', PLAY); btn.setAttribute('aria-label', 'Escuchar'); }
+  });
+  bar.addEventListener('click', function (e) { if (!au || !au.duration) return; var r = bar.getBoundingClientRect(); au.currentTime = (e.clientX - r.left) / r.width * au.duration; });
+})();
+</script>
 </body>
 </html>
